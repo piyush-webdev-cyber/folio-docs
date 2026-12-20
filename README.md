@@ -1,10 +1,12 @@
 # Folio
 
+**Live demo:** [https://folio-docs-one.vercel.app/](https://folio-docs-one.vercel.app/)
+
 Folio is a collaborative document workspace built with React, TypeScript, Tiptap, Supabase, and Yjs. It includes a document library, rich-text editing, sharing, private imports, and a separately deployable WebSocket service.
 
 ## Live Demo
 
-**Application:** https://your-deployed-url.com
+**Application:** https://folio-docs-one.vercel.app/
 
 **Test accounts:**
 - User 1: Email: flickpicks378@gmail.com, Password: India@321
